@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Student Grade Calculator</title>
+
+    <style>
+        body{
+            font-family: cursive;
+            width: 400px;
+            margin: auto;
+            text-align: center;
+            background-color: #f5e9d0;
+        }
+        .box{
+            background: linear-gradient(to right, #83d57c, #469647);
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: #43582d;
+        }
+        #output2{
+             background: linear-gradient(to left, #5fc654, #cd7324);
+            padding: 15px;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 22px;
+            color: #000000;
+            text-align: center;
+            font-weight: bold;
+        }
+        .calcu{
+             background: linear-gradient(to left, #e49149, #dc802f);
+            padding: 15px;
+            border-radius: 2.5px;
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: #8e531f;
+        }
+          .button {
+        background: linear-gradient(to right, #c63636, #ca7932);
+        color: rgb(230, 205, 68);
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        appearance: none;
+        }
+           
+        .button:hover {
+          transform: scale(1.05);
+          opacity: 0.9;
+            }
+        img{
+            width: 450px;
+            height: 121.5px;
+        }
+
+    </style>
+</head>
+<body>
+
+   
+
+    <div class="calcu">
+    <br>
+    <h1>Student Grade Calculator</h1>
+    </div>
+
+     <img src="goofy.png.png">
+
+<p>First Name: <input id="fname"></p>
+<p>Last Name: <input id="lname"></p>
+
+    <h3>Subject Grades  </h3>
+
+<p>Science: <input id="Science" type="number"></p>
+<p>Math: <input id="Math" type="number"></p>
+<p>English: <input id="English" type="number"></p>
+<p>SS: <input id="SS" type="number"></p>
+<p>ICT: <input id="ICT" type="number"></p>
+<p>PE: <input id="PE" type="number"></p>
+
+<button class="button" py-click="button">Calculate Average</button>
+
+<br>
+
+<div class="box">
+    <p>Name: <span id="studentname"></span></p>
+</div>
+
+    <img src="oioi.png">
+
+<p id="output"></p>
+<div id="output2"></div>
+<br>
+<script type="py" src="main.py"></script>
+
+</body>
+</html>
